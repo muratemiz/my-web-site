@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Murat Temiz portföyü: web, mobil, AI entegrasyonları ve uçtan uca yazılım çözümleri.">
+    <link rel="canonical" href="https://murattemiz.com/">
+    <meta property="og:title" content="Murat Temiz | Software Developer">
+    <meta property="og:description" content="Web, mobil ve AI odaklı akıllı ve sürdürülebilir çözümler.">
+    <meta property="og:url" content="https://murattemiz.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://murattemiz.com/Anasayfa-dosyaları/pp.jpg">
+    <meta name="author" content="Murat Temiz">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Murat Temiz | Software Developer">
+    <meta name="twitter:description" content="Web, mobil ve AI odaklı akıllı ve sürdürülebilir çözümler.">
+    <meta name="twitter:image" content="https://murattemiz.com/Anasayfa-dosyaları/pp.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicon.svg">
+    <title>Murat Temiz | Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data: Person & WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Murat Temiz",
+      "jobTitle": "Software Developer",
+      "url": "https://murattemiz.com/",
+      "image": "https://murattemiz.com/Anasayfa-dosyaları/pp.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/temizmurat",
+        "https://github.com/muratemiz",
+        "https://x.com/TemizMurat0",
+        "https://temizmurat.medium.com"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Murat Temiz",
+      "url": "https://murattemiz.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.google.com/search?q=murat+temiz",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    </head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">
+                    <img src="Anasayfa-dosyaları/pp.jpg" alt="Murat Temiz" width="50" height="50" loading="lazy">
+                    <span class="logo-name">Murat Temiz</span>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="#home" data-key="nav_home">Ana Sayfa</a></li>
+                        <li><a href="#about" data-key="nav_about">Hakkımda</a></li>
+                        <li><a href="#projects" data-key="nav_projects">Projeler</a></li>
+                        <li><a href="#contact" data-key="nav_contact">İletişim</a></li>
+                        <li class="nav-dropdown">
+                            <a href="javascript:void(0)" class="nav-dropdown-trigger" role="button" aria-haspopup="true" aria-expanded="false">CV</a>
+                            <div class="dropdown-menu">
+                                <a href="cv/MURAT%20TEMİZ%20TR.pdf" target="_blank" rel="noopener">CV (TR)</a>
+                                <a href="cv/MURAT%20TEMİZ%20EN.pdf" target="_blank" rel="noopener">CV (EN)</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="langswitcher">
+                        <div class="lang-btn tr active" onclick="changeLang('tr')"><span>TR</span></div>
+                        <div class="lang-btn en" onclick="changeLang('en')"><span>EN</span></div>
+                        <div class="lang-btn sq" onclick="changeLang('sq')"><span>SQ</span></div>
+                    </div>
+
+                    <div class="daynight">
+                        <label for="checkbox">
+                            <input type="checkbox" id="checkbox">
+                            <div class="toggle">
+                                <div class="cloud"></div>
+                                <div class="star"></div>
+                                <div class="sea"></div>
+                                <div class="mountains"></div>
+                            </div>
+                        </label>
+                    </div>
+                </nav>
+                <div class="mobile-menu" role="button" aria-label="Mobil menüyü aç">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <canvas id="particle-canvas"></canvas>
+
+        <div class="container">
+            <div class="wp-anim-wrapper">
+                <div class="image-container">
+                    <img src="Anasayfa-dosyaları/ikon0.png" alt="wordpress-folder-icon">
+                </div>
+                <div class="text-container">
+                    <h1 data-key="hero_title">Merhaba, Ben Murat Temiz</h1>
+                    <div class="fading-effect"></div>
+                </div>
+            </div>
+
+            <p class="hero-description" data-key="hero_desc">
+                Yönetim Bilişim Sistemleri perspektifiyle; Web dünyasındaki yapay zeka entegrasyonlarına kadar
+                tüm dijital ortamlarda akıllı ve sürdürülebilir çözümler geliştiriyorum.
+                Karmaşıklığı sadeliğe, veriyi performansa dönüştürüyorum.
+            </p>
+            <a href="#projects" class="btn" data-key="btn_projects">Projeler</a>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/temizmurat" title="LinkedIn">
+                    <svg class="social-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
+                </a>
+                <a href="https://x.com/TemizMurat0" title="Twitter">
+                    <svg class="social-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/2.muratt" title="Instagram">
+                    <svg class="social-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.28.058 1.688.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.981-6.98.058-1.28.072-1.688.072-4.949 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" />
+                    </svg>
+                </a>
+                <a href="https://github.com/muratemiz" title="GitHub">
+                    <svg class="social-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://temizmurat.medium.com" title="Blog">
+                    <svg class="social-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="about_title">Hakkımda</h2>
+                <p class="section-description" data-key="about_desc">
+                    Teknik becerilerim, projelerim ve profesyonel ilgi alanlarım hakkında daha fazla bilgiye aşağıdan
+                    göz atabilirsiniz.
+                </p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-key="about_sub">Beni Tanıyın!</h3>
+                    <p data-key="about_p1">
+                        Dijital dünyayı yalnızca takip eden değil, teknolojiyle reshape eden bir Çözüm Mimarıyım.
+                        İstanbul Topkapı Üniversitesi’nde YBS eğitimime devam ederken; web geliştirme süreçlerini,
+                        <strong> AI veakıllı otomasyon</strong> sistemleriyle entegre ederek uçtan uca çözümler kurguluyorum.
+                    </p>
+                    <p data-key="about_p2">Benim için bir proje; yalnızca kod satırlarından ibaret değil, operasyonel verimliliği maksimize
+                        eden stratejik bir kurgudur. <strong>Frontend, Backend, Fullstack ve Yapay Zeka
+                        Ajanları</strong> yetkinliklerimi süreç yönetimi disipliniyle harmanlayarak, karmaşık iş akışlarını scalable ve akıllı sistemlere
+                        dönüştürüyorum.
+                    </p>
+                   
+                    <p data-key="about_p3">
+                        Gelişim odaklı bir profesyonel olarak, teknoloji ekosistemiyle etkileşimde kalmayı önemsiyor; katma
+                        değer yaratabileceğimiz vizyoner iş fırsatlarına ve networking süreçlerine her zaman açık kapı
+                        bırakıyorum. Enerjimin ve teknik birikimimin projenize leverage etkisi yaratacağını düşünüyorsanız,
+                        <a href="https://www.linkedin.com/in/temizmurat">LinkedIn</a> ve 
+                        <a href="https://www.instagram.com/2.muratt?igsh=dW9oZTBoenZ0aDNj&utm_source=qr">Instagram</a> üzerinden iletişime geçebilirsiniz.
+                    </p>
+
+                    <a href="#contact" class="btn" data-key="btn_contact">İletişime Geç</a>
+                </div>
+
+                <div class="skills">
+                    <h3 data-key="skills_title">Becerilerim</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Wordpress</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Github</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">MCP</span>
+                        <span class="skill-tag">SEO</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">N8N</span>
+                        <span class="skill-tag">Ai Agent</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="projects_title">Projeler</h2>
+                <p class="section-description" data-key="projects_desc">
+                    Burada oluşturduğum kişisel ve müşteri projelerinden bazılarını bulacaksınız,
+                    her proje kendi vaka çalışmasını içermektedir
+                </p>
+            </div>
+
+            <div class="project-item">
+                <div class="project-img">
+                    <img src="Proje-1-dosyaları/proje1-resim.jpg" alt="Dopefolio" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3 data-key="p1_title">Dopefolio</h3>
+                    <p data-key="p1_desc">
+                        Dopefolio, CSS-Tricks, Hostinger gibi en büyük teknoloji sitelerinde yer alan
+                        ve dünya çapında binlerce geliştirici tarafından kullanılan başarılı bir
+                        Açık Kaynak projesidir
+                    </p>
+                    <a href="javascript:void(0)" onclick="openProject('proje1.html')" class="btn" data-key="btn_case">Vaka Çalışması</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-img">
+                    <img src="Proje-2-dosyaları/proje2-resim.jpg" alt="Wilsonport" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3 data-key="p2_title">Wilsonport</h3>
+                    <p data-key="p2_desc">
+                        Wilsonport çok hizmetli bir lojistik ve nakliye şirketidir ve web sitelerini
+                        bildiğim frontend araçlarını kullanarak sıfırdan oluşturdum.
+                    </p>
+                    <a href="javascript:void(0)" onclick="openProject('proje2.html')" class="btn" data-key="btn_case">Vaka Çalışması</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-img">
+                    <img src="Proje-3-dosyaları/proje3-resim.jpg" alt="Boreal Coffee" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3 data-key="p3_title">Boreal Coffee Klonu</h3>
+                    <p data-key="p3_desc">
+                        Boreal Coffee'nin resmi web uygulamasının ön yüzünü yeniden oluşturdum çünkü
+                        güzel kullanıcı arayüzü ilgimi çekti. Tüm ön yüzü oluşturmak benim için
+                        harika bir deneyimdi.
+                    </p>
+                    <a href="javascript:void(0)" onclick="openProject('proje3.html')" class="btn" data-key="btn_case">Vaka Çalışması</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-img">
+                    <img src="Proje-4-dosyaları/proje4-resim.png" alt="Crown Template" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3 data-key="p4_title">Crown Şablonu</h3>
+                    <p data-key="p4_desc">
+                        Crown, restoran ve gıda endüstrisini hedefleyen ve herkesin işini çevrimiçi
+                        olarak sunmak için kullanabileceği bir web şablonudur.
+                    </p>
+                    <a href="javascript:void(0)" onclick="openProject('proje4.html')" class="btn" data-key="btn_case">Vaka Çalışması</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="contact_title">İletişim</h2>
+                <p class="section-description" data-key="contact_form_desc">
+                    Aşağıdaki formu doldurarak benimle iletişime geçmekten çekinmeyin,
+                    en kısa sürede size geri dönüş yapacağım.
+                </p>
+            </div>
+
+            <form class="contact-form" id="my-contact-form" action="https://formspree.io/f/mrezqook" method="POST">
+                <div class="form-group">
+                    <label for="name" data-key="form_name">İsim</label>
+                    <input type="text" id="name" name="name" placeholder="" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email" data-key="form_email">E-posta</label>
+                    <input type="email" id="email" name="email" placeholder="" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message" data-key="form_message">Mesaj</label>
+                    <textarea id="message" name="message" placeholder="" required aria-required="true"></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn" data-key="form_btn">Gönder</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 data-key="footer_name">MURAT TEMİZ</h3>
+                    <p data-key="footer_desc">
+                        Bir ürünün fikirden yayına alınma sürecindeki tüm aşamalarda aktif rol alan, uçtan uca çözümler
+                        üreterek ürün başarısına katkı sağlayan bir <strong>Yazılım Geliştiriciyim.</strong>
+                    </p>
+                </div>
+
+                <div class="footer-social">
+                    <h3 data-key="footer_social_title">Sosyal Medya</h3>
+                    <div class="footer-social-links">
+                        <a href="https://www.linkedin.com/in/temizmurat" title="LinkedIn">
+                            <svg class="social-icon" viewBox="0 0 24 24" width="30" height="30">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a href="https://x.com/TemizMurat0" title="X">
+                            <svg class="social-icon" viewBox="0 0 24 24" width="30" height="30">
+                                <path
+                                    d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/2.muratt/" title="Instagram">
+                            <svg class="social-icon" viewBox="0 0 24 24" width="30" height="30">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204 013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.28.058 1.688.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.981-6.98.058-1.28.072-1.688.072-4.949 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" />
+                            </svg>
+                        </a>
+                        <a href="https://github.com/muratemiz" title="GitHub">
+                            <svg class="social-icon" viewBox="0 0 24 24" width="30" height="30">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://temizmurat.medium.com" title="Blog">
+                            <svg class="social-icon" viewBox="0 0 24 24" width="30" height="30">
+                                <path
+                                    d="M19 5v14H5V5h14m1.1-2H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM11 7h6v2h-6V7zm0 4h6v2h-6v-2zm0 4h3v2h-3v-2zM7 7h2v2H7V7zm0 4h2v2H7v-2zm0 4h2v2H7v-2z" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© Telif Hakkı 2025. <a href="#">MURAT TEMİZ</a> tarafından yapılmıştır</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ==========================================
+         🤖 CHAT AI BÖLÜMÜ - Yapay zeka asistan penceresi
+         ========================================== -->
+    <div id="chat-wrapper">
+            <div id="chat-box">
+                <div id="chat-header">
+                    <span> Murat AI Asistan</span>
+                    <span style="cursor:pointer" onclick="toggleChat()">✕</span>
+                </div>
+                <div id="chat-messages">
+                    <div class="msg ai-msg">Merhaba! Ben Murat'ın yapay zeka asistanıyım. Size nasıl yardımcı olabilirim?</div>
+                </div>
+                <div id="chat-input-area">
+                    <input type="text" id="ai-input" placeholder="Bir şey yazın..." onkeypress="if(event.key === 'Enter') sendMessage()">
+                    <button onclick="sendMessage()" style="background:transparent; border:none; color:var(--primary-color); cursor:pointer; font-weight:bold; padding-left:10px;">Gönder</button>
+                </div>
+            </div>
+            <button id="chat-btn" onclick="toggleChat()">💬</button>
+        </div>
+
+            <script src="main.js" defer></script>
+</body>
+
+</html>
